@@ -24,7 +24,10 @@
     "start-json-server": "npx json-server ./server/db.json --port 3004",
     "start-app": "react-scripts start",
     "build": "react-scripts build",
-    "test": "npx playwright install && npx playwright test"
+    "test": "npm run cypress:run",
+    "cypress:open": "cypress open",
+    "cypress:run": "start-server-and-test start-json-server http://localhost:3004 start-app http://localhost:3000 \"cypress run\"",
+    "cypress:run:dev": "cypress run"
   },
   "eslintConfig": {
     "extends": [
@@ -45,8 +48,8 @@
     ]
   },
   "devDependencies": {
-    "@playwright/test": "^1.51.1",
     "@types/node": "^22.13.17",
-    "playwright": "^1.52.0"
+    "cypress": "^15.13.1",
+    "start-server-and-test": "^2.1.5"
   }
 }

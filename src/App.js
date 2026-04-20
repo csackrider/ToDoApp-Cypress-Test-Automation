@@ -1,10 +1,10 @@
 import './App.css';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import TopNav from './components/TopNav';
-import AddNote from './components/AddNote';
-import ListNotes from './components/ListNotes';
-import EditNote from './components/EditNote';
-import ViewNote from './components/ViewNote';
+import AddTodo from './components/AddTodo';
+import ListTodos from './components/ListTodos';
+import EditTodo from './components/EditTodo';
+import ViewTodo from './components/ViewTodo';
 
 function App() {
   return (
@@ -13,10 +13,10 @@ function App() {
          <TopNav />
 
          <Routes>
-           <Route path="/" element={<ListNotes/>}/>
-           <Route path="edit/:id" element={<EditNote/>}/>
-           <Route path="/add" element={<AddNote/>}/>
-           <Route path="view/:id" element={<ViewNote/>}/>
+          <Route path="/" element={<ListTodos/>}/>
+          <Route path="edit/:id" element={<EditTodo/>}/>
+          <Route path="/add" element={<AddTodo/>}/>
+          <Route path="view/:id" element={<ViewTodo/>}/>
          </Routes>
 
        </div>

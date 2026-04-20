@@ -1,29 +1,14 @@
 {
-  "notes": [
+  "todos": [
     {
-      "title": "EditNoteRequiredFields",
-      "description": "Some text here",
-      "id": "9805"
+      "title": "Test todo",
+      "description": "This is just a test todo that has some gibberish in it just for testing.\n",
+      "id": "1"
     },
     {
-      "id": "6842",
-      "title": "AutomatedTest",
+      "id": "9638",
+      "title": "EditTodoRequiredFields",
       "description": "Some text here"
-    },
-    {
-      "id": "7c80",
-      "title": "AutomatedTest",
-      "description": "Some text here"
-    },
-    {
-      "id": "5377",
-      "title": "EditNoteRequiredFields",
-      "description": "Some text here"
-    },
-    {
-      "title": "NoteToEdit",
-      "description": "updated text for a test",
-      "id": "e7b9"
     }
   ]
 }

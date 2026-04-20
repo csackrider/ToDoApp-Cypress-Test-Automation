@@ -4,7 +4,7 @@ function navLinkClass({ isActive }) {
   return isActive ? 'topnav-link topnav-link--active' : 'topnav-link';
 }
 
-function NotesLogo() {
+function TodosLogo() {
   return (
     <svg
       className="topnav-logo"
@@ -29,8 +29,8 @@ export default function TopNav() {
     <nav className="topnav" aria-label="Main">
       <div className="topnav-inner">
         <Link to="/" className="topnav-brand">
-          <NotesLogo />
-          <span className="topnav-title">Notes Demo</span>
+          <TodosLogo />
+          <span className="topnav-title">ToDo Demo</span>
         </Link>
         <ul className="topnav-list">
           <li>
@@ -40,7 +40,7 @@ export default function TopNav() {
           </li>
           <li>
             <NavLink id="add" to="/add" className={navLinkClass}>
-              Add Note
+              Add ToDo
             </NavLink>
           </li>
         </ul>
